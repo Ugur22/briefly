@@ -16,9 +16,9 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.0",
     "nx": "^24.1.1",
-    "supabase": "3.5.0",
+    "supabase": "3.6.0",
     "typescript": "~6.0",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
   }
 }
